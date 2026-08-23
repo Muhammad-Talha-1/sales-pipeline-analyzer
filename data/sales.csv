@@ -1,0 +1,11 @@
+order_id,product,category,quantity,price,discount,sales_rep,date,email,phone
+ORD-001,Laptop,Electronics,2,75000,0.1,Talha,2024-01-15,talha@gmail.com,+92-300-1234567
+ORD-002,Phone,Electronics,5,45000,0.05,Ahmed,2024-01-16,ahmed@gmail.com,+92-301-2345678
+ORD-003,Desk,Furniture,1,15000,0.0,Sara,2024-01-17,sara@yahoo.com,+92-302-3456789
+ORD-004,Chair,Furniture,4,8000,0.15,Talha,2024-01-18,talha@gmail.com,+92-300-1234567
+ORD-005,Laptop,Electronics,1,75000,0.2,Ahmed,2024-01-19,ahmed@gmail.com,+92-301-2345678
+ORD-006,Notebook,Stationery,50,200,0.0,Sara,2024-01-20,sara@yahoo.com,+92-302-3456789
+ORD-007,Monitor,Electronics,3,35000,0.1,Talha,2024-01-21,talha@gmail.com,+92-300-1234567
+ORD-008,Keyboard,Electronics,10,3500,0.05,Ahmed,2024-01-22,ahmed@gmail.com,+92-301-2345678
+ORD-009,Sofa,Furniture,2,25000,0.1,Sara,2024-01-23,sara@yahoo.com,+92-302-3456789
+ORD-010,Pen,Stationery,100,50,0.0,Talha,2024-01-24,talha@gmail.com,+92-300-1234567
